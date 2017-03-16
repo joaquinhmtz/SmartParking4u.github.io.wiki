@@ -2,7 +2,7 @@ Welcome to the SmartParking4u.github.io wiki!
 # Avance de proyecto final: Presentación y avances.
 
 
-**Integrantes del equipo:**
+## **Integrantes del equipo:**
 · Hernández Martínez Joaquín
 · Nava Rojas Edgardo
 · Mario Morales Sánchez
